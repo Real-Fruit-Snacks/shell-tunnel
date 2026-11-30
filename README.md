@@ -28,6 +28,7 @@ Static SSH server for bind and reverse shells, PTY and SFTP
 - [Usage, Build Options & Known Issues](docs/USAGE.md)
 - [Prebuilt Releases](https://github.com/Real-Fruit-Snacks/shell-tunnel/releases/latest)
 - [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+- [Issues](https://github.com/Real-Fruit-Snacks/shell-tunnel/issues): questions and bug reports
 
 ## License
 
