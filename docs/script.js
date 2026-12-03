@@ -610,9 +610,14 @@
             tab.addEventListener('click', function () {
                 selectTab(tab, false);
             });
+            tab.addEventListener('focus', function () {
+                if (tab.getAttribute('aria-selected') !== 'true') {
+                    selectTab(tab, false);
+                }
+            });
         });
 
-        if (tablist) {
+        if (tablist && !('focusgroup' in HTMLElement.prototype)) {
             tablist.addEventListener('keydown', function (ev) {
                 var current = tabs.indexOf(document.activeElement);
                 if (current < 0) return;

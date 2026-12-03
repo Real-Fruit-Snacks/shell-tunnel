@@ -22,6 +22,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#050507">
 <link rel="preload" href="fonts/big-shoulders-stencil-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>
     // LX 263 Dark default; opt-in LX 512 Light synced via rfs-theme and color-scheme across RFS pages.
@@ -130,7 +131,7 @@
             </div>
 
             <!-- Interactive Vector Topology Diagram (CSS-variable themed for LX 263 Dark & LX 512 Light) -->
-            <div class="topo-stage">
+            <div class="topo-stage" tabindex="0" role="region" aria-label="Interactive pivot schematic">
                 <svg class="topo-svg" id="topo-svg" viewBox="0 0 980 284" role="img" aria-labelledby="topo-svg-title topo-svg-desc">
                     <title id="topo-svg-title">Interactive shell-tunnel SSH pivot topology</title>
                     <desc id="topo-svg-desc">Architectural diagram connecting Operator Box (Kali) through an Encrypted SSH Tunnel to Target Host (Static Binary), dynamically reflecting Reverse callback versus Bind listener mode and optional TLS wrapping.</desc>
@@ -820,15 +821,10 @@
     <p class="foot-copy">GPLv3 — fork of Ferdinor's undertow (2021). For authorized security testing with explicit written permission only.</p>
     <nav class="foot-links" aria-label="Footer">
         <a href="https://github.com/Real-Fruit-Snacks/shell-tunnel">Source</a>
-        <span aria-hidden="true">·</span>
         <a href="https://github.com/Real-Fruit-Snacks/shell-tunnel/blob/main/docs/USAGE.md">Usage</a>
-        <span aria-hidden="true">·</span>
         <a href="https://github.com/Real-Fruit-Snacks/shell-tunnel/releases/latest">Releases</a>
-        <span aria-hidden="true">·</span>
         <a href="https://github.com/Real-Fruit-Snacks/shell-tunnel/blob/main/CHANGELOG.md">Changelog</a>
-        <span aria-hidden="true">·</span>
         <a href="https://github.com/Real-Fruit-Snacks/shell-tunnel/blob/main/SECURITY.md">Security</a>
-        <span aria-hidden="true">·</span>
         <a href="https://real-fruit-snacks.github.io/">RFS</a>
     </nav>
 </footer>
