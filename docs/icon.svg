@@ -10,10 +10,14 @@
   <rect width="64" height="64" rx="14" fill="url(#app-ico-cyc-rise)" opacity=".72" />
   <rect x=".625" y=".625" width="62.75" height="62.75" rx="13.375" fill="none" stroke="#374653" stroke-width="1.25" />
   <g id="app-sym-shell-tunnel">
-    <path fill="#74B8E8" d="M10 21L32 10 54 21V43L32 54 10 43Z"/>
-    <path fill="#245D85" d="M10 43L32 31 54 43 32 54Z"/>
-    <path fill="#050507" d="M16 25L32 17 48 25V41L32 49 16 41Z"/>
-    <path fill="#F5F7F9" d="M19 26L23 22 33 32 23 42 19 38 25 32Z"/>
-    <path fill="#F06E2B" d="M32 36H43V43H32Z"/>
+    <path fill="#245D85" d="M10 51V27L21 15 32 10 45 16 54 28V51L45 54V48L48 46V30L41 22 32 19 23 22 16 30V46L19 48V54Z"/>
+    <path fill="#74B8E8" d="M10 48V27L21 15 32 10 45 16 54 28 41 22 32 19 23 22 16 30Z"/>
+    <path fill="#B5DDF7" d="M32 10 45 16 54 28 41 22Z"/>
+    <path fill="#B5DDF7" d="M10 27 21 15 32 10 35 14 25 17Z"/>
+    <path fill="#F5F7F9" d="M20 31 24 27 34 36 24 45 20 41 26 36Z"/>
+    <path fill="#F06E2B" d="M34 39H44V45H34Z"/>
+    <path fill="#FF9254" d="M34 39H44L34 45Z"/>
+    <path fill="#4790BD" d="M54 28V51L45 54 50 47Z"/>
+    <path fill="#3E80AD" d="M10 51 16 46 19 48 19 54Z"/>
   </g>
 </svg>
