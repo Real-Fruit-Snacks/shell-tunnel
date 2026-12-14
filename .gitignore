@@ -10,3 +10,7 @@ assets/id_shell-tunnel.pub
 # Claude Code
 CLAUDE.md
 .omc/
+
+# Local maintainer instructions
+AGENTS.md
+AGENTS.override.md
