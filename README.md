@@ -4,7 +4,7 @@ Static SSH server for bind and reverse shells, PTY and SFTP
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg">
-  <img alt="shell-tunnel: a tuned static binary on the target becomes a PTY shell for the operator's plain ssh client" src="docs/assets/cover-light.svg" width="100%">
+  <img src="docs/assets/cover-light.svg" alt="Shell Tunnel. A natural stone arch frames the sunlit water of an alpine lake." width="100%">
 </picture>
 
 ```sh
@@ -29,6 +29,12 @@ Static SSH server for bind and reverse shells, PTY and SFTP
 - [Prebuilt Releases](https://github.com/Real-Fruit-Snacks/shell-tunnel/releases/latest)
 - [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 - [Issues](https://github.com/Real-Fruit-Snacks/shell-tunnel/issues): questions and bug reports
+
+## Reporting an issue
+
+Keep personal details and private system names out of public reports.
+Check screenshots for account details before sharing them.
+Use the [security policy](SECURITY.md) for sensitive reports.
 
 ## License
 
