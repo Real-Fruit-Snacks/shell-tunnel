@@ -4,7 +4,7 @@ Static SSH server for bind and reverse shells, PTY and SFTP
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg">
-  <img src="docs/assets/cover-light.svg" alt="Shell Tunnel. A natural stone arch frames the sunlit water of an alpine lake." width="100%">
+  <img src="docs/assets/cover-light.svg" alt="Shell Tunnel. Amber and blue light trails curve through a steel tunnel toward sunrise over a mountain lake." width="100%">
 </picture>
 
 ```sh
